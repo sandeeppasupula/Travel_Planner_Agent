@@ -1,0 +1,106 @@
+[
+    {
+        "restaurant_id": "RES0001",
+        "name": "Fisherman's Wharf",
+        "city": "Goa",
+        "cuisine": "Goan Seafood & Continental",
+        "avg_cost_for_two": 1500,
+        "rating": 4.6
+    },
+    {
+        "restaurant_id": "RES0002",
+        "name": "Britto's Baga",
+        "city": "Goa",
+        "cuisine": "Beach Shack & Seafood",
+        "avg_cost_for_two": 1200,
+        "rating": 4.4
+    },
+    {
+        "restaurant_id": "RES0003",
+        "name": "Karim's Old Delhi",
+        "city": "Delhi",
+        "cuisine": "Mughlai & Kebabs",
+        "avg_cost_for_two": 900,
+        "rating": 4.5
+    },
+    {
+        "restaurant_id": "RES0004",
+        "name": "Saravana Bhavan",
+        "city": "Delhi",
+        "cuisine": "South Indian Vegetarian",
+        "avg_cost_for_two": 600,
+        "rating": 4.4
+    },
+    {
+        "restaurant_id": "RES0005",
+        "name": "Paradise Biryani",
+        "city": "Hyderabad",
+        "cuisine": "Hyderabadi Biryani",
+        "avg_cost_for_two": 800,
+        "rating": 4.5
+    },
+    {
+        "restaurant_id": "RES0006",
+        "name": "Bawarchi",
+        "city": "Hyderabad",
+        "cuisine": "Biryani & Tandoori",
+        "avg_cost_for_two": 700,
+        "rating": 4.4
+    },
+    {
+        "restaurant_id": "RES0007",
+        "name": "Cafe Mondegar",
+        "city": "Mumbai",
+        "cuisine": "Parsi & Continental",
+        "avg_cost_for_two": 1100,
+        "rating": 4.5
+    },
+    {
+        "restaurant_id": "RES0008",
+        "name": "Bademiya",
+        "city": "Mumbai",
+        "cuisine": "Street Rolls & Kebabs",
+        "avg_cost_for_two": 700,
+        "rating": 4.2
+    },
+    {
+        "restaurant_id": "RES0009",
+        "name": "Vidyarthi Bhavan",
+        "city": "Bangalore",
+        "cuisine": "South Indian Masala Dosa",
+        "avg_cost_for_two": 350,
+        "rating": 4.7
+    },
+    {
+        "restaurant_id": "RES0010",
+        "name": "Toit Brewpub",
+        "city": "Bangalore",
+        "cuisine": "Craft Beer & Pub Food",
+        "avg_cost_for_two": 1600,
+        "rating": 4.6
+    },
+    {
+        "restaurant_id": "RES0011",
+        "name": "LMB (Laxmi Mishtan Bhandar)",
+        "city": "Jaipur",
+        "cuisine": "Rajasthani Thali & Sweets",
+        "avg_cost_for_two": 900,
+        "rating": 4.4
+    },
+    {
+        "restaurant_id": "RES0012",
+        "name": "Murugan Idli Shop",
+        "city": "Chennai",
+        "cuisine": "South Indian Breakfast",
+        "avg_cost_for_two": 400,
+        "rating": 4.6
+    },
+    {
+        "restaurant_id": "RES0013",
+        "name": "Peter Cat",
+        "city": "Kolkata",
+        "cuisine": "Chelo Kebab & Continental",
+        "avg_cost_for_two": 1300,
+        "rating": 4.7
+    }
+]

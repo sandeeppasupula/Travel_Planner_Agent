@@ -1,0 +1,407 @@
+[
+    {
+        "place_id": "PLC0001",
+        "name": "Red Fort",
+        "city": "Delhi",
+        "type": "fort",
+        "rating": 4.6,
+        "entry_fee": 50,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0002",
+        "name": "Akshardham Temple",
+        "city": "Delhi",
+        "type": "temple",
+        "rating": 4.8,
+        "entry_fee": 0,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0003",
+        "name": "National Museum",
+        "city": "Delhi",
+        "type": "museum",
+        "rating": 4.4,
+        "entry_fee": 20,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0004",
+        "name": "Hauz Khas Lake & Deer Park",
+        "city": "Delhi",
+        "type": "lake",
+        "rating": 4.5,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0005",
+        "name": "Qutub Minar",
+        "city": "Delhi",
+        "type": "monument",
+        "rating": 4.7,
+        "entry_fee": 40,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0006",
+        "name": "Chandni Chowk Market",
+        "city": "Delhi",
+        "type": "market",
+        "rating": 4.5,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0007",
+        "name": "Gateway of India",
+        "city": "Mumbai",
+        "type": "monument",
+        "rating": 4.6,
+        "entry_fee": 0,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0008",
+        "name": "Marine Drive & Chowpatty",
+        "city": "Mumbai",
+        "type": "beach",
+        "rating": 4.8,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0009",
+        "name": "Chhatrapati Shivaji Maharaj Vastu Museum",
+        "city": "Mumbai",
+        "type": "museum",
+        "rating": 4.7,
+        "entry_fee": 100,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0010",
+        "name": "Bandra Fort",
+        "city": "Mumbai",
+        "type": "fort",
+        "rating": 4.3,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0011",
+        "name": "Siddhivinayak Temple",
+        "city": "Mumbai",
+        "type": "temple",
+        "rating": 4.7,
+        "entry_fee": 0,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0012",
+        "name": "Colaba Causeway Market",
+        "city": "Mumbai",
+        "type": "market",
+        "rating": 4.4,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0013",
+        "name": "Baga Beach",
+        "city": "Goa",
+        "type": "beach",
+        "rating": 4.6,
+        "entry_fee": 0,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0014",
+        "name": "Candolim Market & Beach",
+        "city": "Goa",
+        "type": "market",
+        "rating": 4.4,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0015",
+        "name": "Basilica of Bom Jesus (Old Goa)",
+        "city": "Goa",
+        "type": "monument",
+        "rating": 4.7,
+        "entry_fee": 0,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0016",
+        "name": "Fort Aguada",
+        "city": "Goa",
+        "type": "fort",
+        "rating": 4.5,
+        "entry_fee": 25,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0017",
+        "name": "Calangute Beach & Water Sports",
+        "city": "Goa",
+        "type": "beach",
+        "rating": 4.5,
+        "entry_fee": 500,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0018",
+        "name": "Anjuna Flea Market",
+        "city": "Goa",
+        "type": "market",
+        "rating": 4.3,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0019",
+        "name": "Lalbagh Botanical Garden",
+        "city": "Bangalore",
+        "type": "park",
+        "rating": 4.6,
+        "entry_fee": 30,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0020",
+        "name": "Bangalore Palace",
+        "city": "Bangalore",
+        "type": "monument",
+        "rating": 4.4,
+        "entry_fee": 250,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0021",
+        "name": "Visvesvaraya Industrial & Tech Museum",
+        "city": "Bangalore",
+        "type": "museum",
+        "rating": 4.6,
+        "entry_fee": 85,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0022",
+        "name": "Ulsoor Lake",
+        "city": "Bangalore",
+        "type": "lake",
+        "rating": 4.2,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0023",
+        "name": "ISKCON Temple Bangalore",
+        "city": "Bangalore",
+        "type": "temple",
+        "rating": 4.7,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0024",
+        "name": "Commercial Street",
+        "city": "Bangalore",
+        "type": "market",
+        "rating": 4.4,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0025",
+        "name": "Charminar & Laad Bazaar",
+        "city": "Hyderabad",
+        "type": "monument",
+        "rating": 4.6,
+        "entry_fee": 25,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0026",
+        "name": "Golconda Fort",
+        "city": "Hyderabad",
+        "type": "fort",
+        "rating": 4.7,
+        "entry_fee": 25,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0027",
+        "name": "Hussain Sagar Lake & Buddha Statue",
+        "city": "Hyderabad",
+        "type": "lake",
+        "rating": 4.5,
+        "entry_fee": 50,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0028",
+        "name": "Salar Jung Museum",
+        "city": "Hyderabad",
+        "type": "museum",
+        "rating": 4.6,
+        "entry_fee": 50,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0029",
+        "name": "Birla Mandir",
+        "city": "Hyderabad",
+        "type": "temple",
+        "rating": 4.7,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0030",
+        "name": "Shilparamam Arts & Crafts Village",
+        "city": "Hyderabad",
+        "type": "market",
+        "rating": 4.4,
+        "entry_fee": 60,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0031",
+        "name": "Amber Palace (Amer Fort)",
+        "city": "Jaipur",
+        "type": "fort",
+        "rating": 4.8,
+        "entry_fee": 100,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0032",
+        "name": "Hawa Mahal",
+        "city": "Jaipur",
+        "type": "monument",
+        "rating": 4.6,
+        "entry_fee": 50,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0033",
+        "name": "City Palace & Museum",
+        "city": "Jaipur",
+        "type": "museum",
+        "rating": 4.6,
+        "entry_fee": 200,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0034",
+        "name": "Jal Mahal & Lake",
+        "city": "Jaipur",
+        "type": "lake",
+        "rating": 4.4,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0035",
+        "name": "Johari Bazaar",
+        "city": "Jaipur",
+        "type": "market",
+        "rating": 4.5,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0036",
+        "name": "Birla Mandir Jaipur",
+        "city": "Jaipur",
+        "type": "temple",
+        "rating": 4.6,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0037",
+        "name": "Marina Beach",
+        "city": "Chennai",
+        "type": "beach",
+        "rating": 4.6,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0038",
+        "name": "Kapaleeshwarar Temple",
+        "city": "Chennai",
+        "type": "temple",
+        "rating": 4.8,
+        "entry_fee": 0,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0039",
+        "name": "Fort St. George Museum",
+        "city": "Chennai",
+        "type": "museum",
+        "rating": 4.3,
+        "entry_fee": 20,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0040",
+        "name": "T. Nagar Ranganathan Street",
+        "city": "Chennai",
+        "type": "market",
+        "rating": 4.4,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0041",
+        "name": "Victoria Memorial",
+        "city": "Kolkata",
+        "type": "monument",
+        "rating": 4.8,
+        "entry_fee": 50,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0042",
+        "name": "Howrah Bridge & Riverfront",
+        "city": "Kolkata",
+        "type": "monument",
+        "rating": 4.7,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    },
+    {
+        "place_id": "PLC0043",
+        "name": "Dakshineswar Kali Temple",
+        "city": "Kolkata",
+        "type": "temple",
+        "rating": 4.9,
+        "entry_fee": 0,
+        "ideal_time": "morning"
+    },
+    {
+        "place_id": "PLC0044",
+        "name": "Indian Museum",
+        "city": "Kolkata",
+        "type": "museum",
+        "rating": 4.6,
+        "entry_fee": 50,
+        "ideal_time": "afternoon"
+    },
+    {
+        "place_id": "PLC0045",
+        "name": "New Market",
+        "city": "Kolkata",
+        "type": "market",
+        "rating": 4.3,
+        "entry_fee": 0,
+        "ideal_time": "evening"
+    }
+]
